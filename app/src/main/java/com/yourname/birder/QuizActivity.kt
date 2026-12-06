@@ -57,6 +57,8 @@ class QuizActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_quiz)
 
+        window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+
         progressBarTime      = findViewById(R.id.progressBarTime)
         tvScore              = findViewById(R.id.tvScore)
         tvProgress           = findViewById(R.id.tvProgress)

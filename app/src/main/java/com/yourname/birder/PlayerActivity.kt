@@ -42,6 +42,8 @@ class PlayerActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_player)
 
+        window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+
         seekBar = findViewById(R.id.seekBar)
         tvElapsed = findViewById(R.id.tvElapsed)
         tvDuration = findViewById(R.id.tvDuration)
